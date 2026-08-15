@@ -4,6 +4,7 @@ An AI chatbot that gives personalized first aid and home care guidance,
 remembers a user's medical context across sessions, and grounds its answers
 with real-time web and reference lookups.
 
+
 ## Stack
 
 | Piece | Tech | Role |
